@@ -1,0 +1,223 @@
+[
+  {
+    "id": 0,
+    "category": "Cyber Crime",
+    "title": "Cyberbullying",
+    "description": "Using digital platforms to harass or bully someone. Common on social media.",
+    "law": "IT Act, Section 66A (now invalid) & IPC 507",
+    "steps": [
+      "Save messages, screenshots as proof.",
+      "Report to https://cybercrime.gov.in or nearest police station."
+    ]
+  },
+  {
+    "id": 1,
+    "category": "Consumer Rights",
+    "title": "Defective Products",
+    "description": "You have the right to get a replacement or refund for faulty products.",
+    "law": "Consumer Protection Act, 2019",
+    "steps": [
+      "Complain to seller first.",
+      "Use https://consumerhelpline.gov.in if unresolved."
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Women Rights",
+    "title": "Workplace Harassment",
+    "description": "Protection from sexual harassment at workplace.",
+    "law": "POSH Act, 2013",
+    "steps": [
+      "Report to Internal Complaints Committee.",
+      "Use Women’s Helpline: 1091 if unresolved."
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Traffic Law",
+    "title": "Helmet Rules",
+    "description": "Wearing a helmet is mandatory while riding a two-wheeler.",
+    "law": "Motor Vehicles Act, Section 129",
+    "steps": [
+      "Always wear BIS certified helmet.",
+      "Fine up to ₹1000 for violations."
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Education Rights",
+    "title": "Right to Free Education",
+    "description": "Children aged 6-14 have the right to free and compulsory education.",
+    "law": "Right to Education Act, 2009",
+    "steps": [
+      "Contact local school authorities.",
+      "File complaint to state education board if denied."
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Labour Law",
+    "title": "Minimum Wage",
+    "description": "Workers must be paid at least the government-declared minimum wage.",
+    "law": "Minimum Wages Act, 1948",
+    "steps": [
+      "Check minimum wage for your state.",
+      "Complain to Labour Commissioner if underpaid."
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Tenancy Rights",
+    "title": "Eviction Protection",
+    "description": "Landlord can’t evict tenant without due process.",
+    "law": "Rent Control Acts (varies by state)",
+    "steps": [
+      "Check your rent agreement.",
+      "File a case in rent tribunal if threatened."
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Police Procedure",
+    "title": "Filing an FIR",
+    "description": "You can file an FIR for any cognizable offence.",
+    "law": "CrPC Section 154",
+    "steps": [
+      "Visit nearest police station.",
+      "FIR copy must be given free of charge."
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Digital Rights",
+    "title": "Right to Privacy",
+    "description": "Everyone has the right to protect their personal data.",
+    "law": "Supreme Court Judgment, 2017",
+    "steps": [
+      "Avoid sharing Aadhaar, PAN unnecessarily.",
+      "File complaint if data is misused."
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Public Safety",
+    "title": "Emergency Services Access",
+    "description": "You cannot be denied emergency care at a hospital.",
+    "law": "Supreme Court Guidelines, 1989",
+    "steps": [
+      "Call 108 or visit nearest hospital.",
+      "File PIL if hospital refuses treatment."
+    ]
+  },
+  {
+  "id": 10,
+  "category": "Environment Law",
+  "title": "Plastic Ban",
+  "description": "Certain single-use plastics are banned in India to reduce pollution.",
+  "law": "Plastic Waste Management Rules, 2022",
+  "steps": [
+    "Avoid using banned plastics (like straws, earbuds).",
+    "Report large-scale violations to local municipality."
+  ]
+},
+{
+  "id": 11,
+  "category": "Child Protection",
+  "title": "Child Labour Ban",
+  "description": "Children under 14 cannot be employed in any job or business.",
+  "law": "Child Labour (Prohibition and Regulation) Act, 1986",
+  "steps": [
+    "Report child labour to Childline: 1098.",
+    "Contact district magistrate office for follow-up."
+  ]
+},
+{
+  "id": 12,
+  "category": "Elder Rights",
+  "title": "Maintenance of Parents",
+  "description": "Children are legally bound to support their elderly parents.",
+  "law": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+  "steps": [
+    "Elderly can apply for maintenance in tribunal.",
+    "State provides old age homes for neglected parents."
+  ]
+},
+{
+  "id": 13,
+  "category": "Internet Rights",
+  "title": "Fake News and Misinformation",
+  "description": "Sharing fake news online can lead to legal action.",
+  "law": "IT Act + IPC Section 505(1)(b)",
+  "steps": [
+    "Verify sources before forwarding.",
+    "Report fake news to cyber cell."
+  ]
+},
+{
+  "id": 14,
+  "category": "Health Rights",
+  "title": "Right to Emergency Medical Care",
+  "description": "No hospital can deny emergency care to any patient.",
+  "law": "Supreme Court Guidelines (Parmanand Katara Case)",
+  "steps": [
+    "Seek immediate care without delay.",
+    "Complain to medical council or file PIL if denied."
+  ]
+},
+{
+  "id": 15,
+  "category": "RTI",
+  "title": "Right to Information",
+  "description": "Every Indian citizen has the right to access public records of government.",
+  "law": "RTI Act, 2005",
+  "steps": [
+    "File RTI application via https://rtionline.gov.in/",
+    "Appeal if info is delayed or denied."
+  ]
+},
+{
+  "id": 16,
+  "category": "Student Rights",
+  "title": "Capitation Fee Ban",
+  "description": "Educational institutes cannot demand extra (donation) fees.",
+  "law": "Supreme Court Ruling + UGC Guidelines",
+  "steps": [
+    "Ask for official fee structure.",
+    "Complain to education board or UGC."
+  ]
+},
+{
+  "id": 17,
+  "category": "Women Rights",
+  "title": "Maternity Leave Rights",
+  "description": "Working women are entitled to paid maternity leave.",
+  "law": "Maternity Benefit Act, 1961",
+  "steps": [
+    "Up to 26 weeks of leave for first two children.",
+    "Report violation to labour commissioner."
+  ]
+},
+{
+  "id": 18,
+  "category": "Tenancy Rights",
+  "title": "Rent Increase Limit",
+  "description": "Landlord must give written notice before raising rent.",
+  "law": "State Rent Control Acts",
+  "steps": [
+    "Check rent increase clause in agreement.",
+    "Challenge unreasonable hike legally."
+  ]
+},
+{
+  "id": 19,
+  "category": "Cyber Crime",
+  "title": "Online Fraud & UPI Scams",
+  "description": "Scammers use phishing links or fake apps to steal money.",
+  "law": "IT Act + IPC 420",
+  "steps": [
+    "Freeze transaction within 24 hours on 155260.",
+    "Report at https://cybercrime.gov.in/"
+  ]
+}
+
+]

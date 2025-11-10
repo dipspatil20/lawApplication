@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ law.title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <header>
+    <h1>PocketLegal</h1>
+  </header>
+
+  <div class="container">
+    <a href="/">← Back to Home</a>
+    <h2>{{ law.title }}</h2>
+    <p><strong>Category:</strong> {{ law.category }}</p>
+    <p><strong>Law Reference:</strong> {{ law.law }}</p>
+    <p><strong>Description:</strong> {{ law.description }}</p>
+
+    <h4>Steps You Can Take:</h4>
+    <ul>
+      {% for step in law.steps %}
+        <li>{{ step }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</body>
+</html>

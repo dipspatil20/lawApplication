@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PocketLegal – Home</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <script src="{{ url_for('static', filename='search.js') }}" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1>PocketLegal</h1>
+    <p class="tagline">Know Your Rights – Simple, Clear, Indian Law</p>
+  </header>
+
+  <main class="container">
+    <input type="text" id="searchInput" class="search-box" onkeyup="filterLaws()" placeholder="Search law title or description...">
+
+    <div id="categoryButtons" class="category-buttons">
+      <button onclick="filterByCategory('All')">All</button>
+      {% for category in categories %}
+        <button onclick="filterByCategory('{{ category }}')">{{ category }}</button>
+      {% endfor %}
+    </div>
+
+    <ul id="lawList" class="law-list">
+      {% for law in laws %}
+        <li class="law-item" data-category="{{ law.category }}">
+          <a href="{{ url_for('law_detail', law_id=law.id) }}">
+            <div class="law-card">
+              <h3>{{ law.title }}</h3>
+              <p class="category">{{ law.category }}</p>
+              <p class="desc">{{ law.description }}</p>
+            </div>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </main>
+</body>
+</html>
